@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مكتبة زهرة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="view">
+<div class="bar">
+  <a href="index.html" class="alt" id="home">⌂ المكتبة</a>
+  <button id="zo" class="alt">−</button><button id="zi" class="alt">+</button><button id="fit" class="alt">⤢</button>
+  <span class="info" id="info" dir="ltr"></span>
+  <span class="ttl" id="ttl"></span>
+  <a id="dl" href="#" download>⬇ PDF</a>
+</div>
+<div class="vols" id="vols" style="display:none"></div>
+<div id="scroll"><div id="msg">جاري التحميل…</div><div id="pages"></div></div>
+<script src="books.js"></script>
+<script type="module">
+import * as pdfjsLib from './lib/pdf.min.mjs';
+pdfjsLib.GlobalWorkerOptions.workerSrc='./lib/pdf.worker.min.mjs';
+const q=new URLSearchParams(location.search);
+const book=BOOKS.find(b=>b.id==q.get('b'))||BOOKS[0];
+let vol=Math.max(0,Math.min(book.files.length-1,(+q.get('v')||1)-1));
+document.getElementById('ttl').textContent=book.title;
+const scroll=document.getElementById('scroll'),pagesEl=document.getElementById('pages'),msg=document.getElementById('msg'),info=document.getElementById('info');
+let pdf=null,zoom=1,base=0,pageSizes=[],io=null,rendering=new Map(),pageCount=0;
+const MAXPX=3400;
+function fitWidth(){return Math.min(scroll.clientWidth-16,900)}
+function layout(){
+  base=fitWidth();
+  [...pagesEl.children].forEach((el,i)=>{
+    const s=pageSizes[i];const w=base*zoom;el.style.width=w+'px';el.style.height=(w*s[1]/s[0])+'px';
+    const c=el.querySelector('canvas'); if(c){c.remove();el.dataset.r='';}
+  });
+  observe();
+}
+function observe(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(es=>{es.forEach(e=>{
+    const el=e.target,i=+el.dataset.i;
+    if(e.isIntersecting)render(i,el);else{const c=el.querySelector('canvas');if(c&&el.dataset.r==='1'){c.remove();el.dataset.r='';}}
+  })},{root:scroll,rootMargin:'700px 0px'});
+  [...pagesEl.children].forEach(el=>io.observe(el));
+}
+async function render(i,el){
+  if(el.dataset.r)return;el.dataset.r='0';
+  const gen=++gen_;const page=await pdf.getPage(i+1);
+  const w=base*zoom;const dpr=Math.min(3,Math.max(window.devicePixelRatio||1,1.5));
+  const vp0=page.getViewport({scale:1});if(Math.abs(vp0.height/vp0.width-pageSizes[i][1]/pageSizes[i][0])>0.01){pageSizes[i]=[vp0.width,vp0.height];el.style.height=(base*zoom*vp0.height/vp0.width)+'px';}
+  let scale=(w/vp0.width)*dpr; scale=Math.min(scale,MAXPX/Math.max(vp0.width,vp0.height));
+  const vp=page.getViewport({scale});
+  const c=document.createElement('canvas');c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);
+  const task=page.render({canvasContext:c.getContext('2d'),viewport:vp});
+  try{await task.promise}catch(e){return}
+  if(!el.isConnected||el.dataset.r!=='0'){return}
+  el.appendChild(c);el.dataset.r='1';
+}
+let gen_=0;
+async function open(){
+  msg.style.display='block';msg.innerHTML='<img src="covers/c'+book.id+'.jpg" style="width:min(60vw,320px);border-radius:12px;display:block;margin:0 auto 14px"><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
+  const url=book.files[vol];
+  document.getElementById('dl').href=url;
+  document.getElementById('dl').download=url.split('/').pop();
+  if(pdf){try{pdf.destroy()}catch(e){}}
+  const task=pdfjsLib.getDocument({url,cMapUrl:'./lib/cmaps/',cMapPacked:true,rangeChunkSize:524288,disableAutoFetch:true});
+  task.onProgress=p=>{const e=document.getElementById('prog');if(e)e.textContent='جاري التحميل… '+(p.total?Math.round(p.loaded/p.total*100)+'%':Math.round(p.loaded/1048576)+' MB');};
+  pdf=await task.promise;
+  pageSizes=[];
+  {const p=await pdf.getPage(1);const v=p.getViewport({scale:1});for(let i=0;i<pdf.numPages;i++)pageSizes.push([v.width,v.height]);}
+  pagesEl.innerHTML='';
+  for(let i=0;i<pdf.numPages;i++){const d=document.createElement('div');d.className='pg';d.dataset.i=i;d.innerHTML='<span class="n">'+(i+1)+'</span>';pagesEl.appendChild(d);}
+  msg.style.display='none';layout();scroll.scrollTop=0;updInfo();
+}
+function updInfo(){
+  const els=[...pagesEl.children];const mid=scroll.scrollTop+scroll.clientHeight/3;
+  let cur=0;for(let i=0;i<els.length;i++){if(els[i].offsetTop-pagesEl.offsetTop<=mid)cur=i;else break;}
+  const off=book.files.length>1?vol*54:0;
+  info.textContent=(cur+1+off)+' / '+(book.files.length>1?book.pages:pdf?pdf.numPages:'');
+}
+scroll.addEventListener('scroll',updInfo,{passive:true});
+document.getElementById('zi').onclick=()=>{zoom=Math.min(4,zoom*1.25);layout()};
+document.getElementById('zo').onclick=()=>{zoom=Math.max(.5,zoom/1.25);layout()};
+document.getElementById('fit').onclick=()=>{zoom=1;layout()};
+window.addEventListener('resize',()=>{layout()});
+// pinch zoom
+let pd=0,pz=1;
+scroll.addEventListener('touchstart',e=>{if(e.touches.length==2){pd=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);pz=zoom}},{passive:true});
+scroll.addEventListener('touchend',e=>{if(pd&&e.touches.length<2){pd=0}},{passive:true});
+let pinchT=null;
+scroll.addEventListener('touchmove',e=>{if(e.touches.length==2&&pd){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);const nz=Math.max(.5,Math.min(4,pz*d/pd));zoom=nz;const w=base*zoom;[...pagesEl.children].forEach((el,i)=>{const s=pageSizes[i];el.style.width=w+'px';el.style.height=(w*s[1]/s[0])+'px'});clearTimeout(pinchT);pinchT=setTimeout(()=>layout(),250);e.preventDefault()}},{passive:false});
+if(book.files.length>1){
+  const v=document.getElementById('vols');v.style.display='flex';
+  book.files.forEach((f,i)=>{const b=document.createElement('button');b.textContent='الجزء '+(i+1)+' (صفحات '+(i*54+1)+'–'+Math.min(book.pages,(i+1)*54)+')';b.onclick=()=>{vol=i;[...v.children].forEach((x,j)=>x.classList.toggle('on',j==i));open()};if(i==vol)b.classList.add('on');v.appendChild(b)});
+}
+open().catch(e=>{msg.style.display='block';msg.textContent='تعذر فتح الكتاب: '+e.message});
+</script>
+</body>
+</html>
