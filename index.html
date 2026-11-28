@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مكتبة زهرة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lib">
+<header class="top"><h1>🌈 مكتبة زهرة</h1><p>كتب تمهيدي بجودة الطباعة · تأليف مس هند محمد</p></header>
+<main id="grid" class="grid"></main>
+<footer class="foot">الكتب بملفات PDF الأصلية بجودة الطباعة A4 بدون أي ضغط للجودة</footer>
+<script src="books.js"></script>
+<script>
+const g=document.getElementById('grid');
+BOOKS.forEach(b=>{
+  const a=document.createElement('a');
+  a.className='card'; a.href='viewer.html?b='+b.id;
+  a.innerHTML='<img src="covers/c'+b.id+'.jpg" alt="" loading="lazy"><div class="t">'+b.title+'</div><div class="s">'+b.sub+'</div><div class="p">'+b.pages+' صفحة</div>';
+  g.appendChild(a);
+});
+</script>
+</body>
+</html>

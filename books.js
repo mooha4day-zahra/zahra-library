@@ -1,0 +1,10 @@
+const BOOKS=[
+ {id:1,title:"هيا نتعلم مع زهرة",sub:"الحروف والحركات والقراءة",pages:216,files:["books/b1-1.pdf","books/b1-2.pdf","books/b1-3.pdf","books/b1-4.pdf"],rtl:true},
+ {id:2,title:"كراسة الحروف العربية",sub:"حروفي العربية مع زهرة",pages:144,files:["books/b2.pdf"],rtl:true},
+ {id:3,title:"My ABC Workbook",sub:"كراسة الحروف الإنجليزية",pages:192,files:["books/b3.pdf"],rtl:false},
+ {id:4,title:"كراسة الأرقام",sub:"أتعلم الأرقام من ١ إلى ٢٠",pages:116,files:["books/b4.pdf"],rtl:true},
+ {id:5,title:"أرقامي مع زهرة",sub:"كراسة تدريب الأرقام",pages:108,files:["books/b5.pdf"],rtl:true},
+ {id:6,title:"Numbers with Zahra",sub:"أرقامي بالإنجليزي مع زهرة",pages:45,files:["books/b6.pdf"],rtl:false},
+ {id:7,title:"تعلم مع زهرة",sub:"كتاب تمارين الرياضيات",pages:127,files:["books/b7.pdf"],rtl:true},
+ {id:8,title:"Learn with Zahra",sub:"Math Practice Book",pages:127,files:["books/b8.pdf"],rtl:false}
+];
