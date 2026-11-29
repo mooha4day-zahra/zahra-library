@@ -6,5 +6,6 @@ const BOOKS=[
  {id:5,title:"أرقامي مع زهرة",sub:"كراسة تدريب الأرقام",pages:108,files:["books/b5.pdf"],rtl:true},
  {id:6,title:"Numbers with Zahra",sub:"أرقامي بالإنجليزي مع زهرة",pages:45,files:["books/b6.pdf"],rtl:false},
  {id:7,title:"تعلم مع زهرة",sub:"كتاب تمارين الرياضيات",pages:127,files:["books/b7.pdf"],rtl:true},
- {id:8,title:"Learn with Zahra",sub:"Math Practice Book",pages:127,files:["books/b8.pdf"],rtl:false}
+ {id:8,title:"Learn with Zahra",sub:"Math Practice Book",pages:127,files:["books/b8.pdf"],rtl:false},
+ {id:9,title:"كتاب الحساب",sub:"تعلم مع زهرة · من ٤ إلى ٦ سنوات",pages:170,files:["books/b9.pdf"],rtl:true}
 ];
