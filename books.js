@@ -12,5 +12,7 @@ const BOOKS=[
  {id:11,title:"كراسة تلوين الكواكب",sub:"تعلم مع زهرة · هند محمد",pages:19,files:["books/b11.pdf"],rtl:true},
  {id:12,title:"Places Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:23,files:["books/b12.pdf"],rtl:false},
  {id:13,title:"Animals and Fruits Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:13,files:["books/b13.pdf"],rtl:false},
- {id:14,title:"Toy Friends Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:15,files:["books/b14.pdf"],rtl:false}
+ {id:14,title:"Toy Friends Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:15,files:["books/b14.pdf"],rtl:false},
+ {id:15,title:"كراسة تلوين الحيوانات والفواكه",sub:"تعلم مع زهرة · هند محمد",pages:11,files:["books/b15.pdf"],rtl:true},
+ {id:16,title:"أصدقاء الألعاب",sub:"تعلم مع زهرة · هند محمد",pages:15,files:["books/b16.pdf"],rtl:true}
 ];
