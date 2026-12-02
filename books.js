@@ -9,5 +9,6 @@ const BOOKS=[
  {id:8,title:"Learn with Zahra",sub:"Math Practice Book",pages:127,files:["books/b8.pdf"],rtl:false},
  {id:9,title:"كتاب الحساب",sub:"تعلم مع زهرة · من ٤ إلى ٦ سنوات",pages:170,files:["books/b9.pdf"],rtl:true},
  {id:10,title:"Planets Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:19,files:["books/b10.pdf"],rtl:false},
- {id:11,title:"كراسة تلوين الكواكب",sub:"تعلم مع زهرة · هند محمد",pages:19,files:["books/b11.pdf"],rtl:true}
+ {id:11,title:"كراسة تلوين الكواكب",sub:"تعلم مع زهرة · هند محمد",pages:19,files:["books/b11.pdf"],rtl:true},
+ {id:12,title:"Places Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:23,files:["books/b12.pdf"],rtl:false}
 ];
