@@ -15,4 +15,7 @@ const BOOKS=[
  {id:14,title:"Toy Friends Coloring Book",sub:"Learn with Zahra · Hend Mohamed",pages:15,files:["books/b14.pdf"],rtl:false},
  {id:15,title:"كراسة تلوين الحيوانات والفواكه",sub:"تعلم مع زهرة · هند محمد",pages:11,files:["books/b15.pdf"],rtl:true},
  {id:16,title:"أصدقاء الألعاب",sub:"تعلم مع زهرة · هند محمد",pages:15,files:["books/b16.pdf"],rtl:true}
+,
+ {id:17,title:"Christmas Coloring Book 1",sub:"Learn with Zahra · Ages 4-5",pages:62,files:["books/b17.pdf"],rtl:false},
+ {id:18,title:"Christmas Coloring Book 2",sub:"Learn with Zahra · Ages 6-8",pages:94,files:["books/b18.pdf"],rtl:false}
 ];
