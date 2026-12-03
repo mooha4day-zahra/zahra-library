@@ -21,5 +21,6 @@ const BOOKS=[
 ,
  {id:19,title:"تمارين العد",sub:"عد ولون مع زهرة · هند محمد",pages:41,files:["books/b19.pdf"],rtl:true},
  {id:20,title:"Counting Fun",sub:"Count and color with Zahra · Hend Mohamed",pages:41,files:["books/b20.pdf"],rtl:false},
- {id:21,title:"ABC Exercises",sub:"Trace and learn with Zahra · Hend Mohamed",pages:53,files:["books/b21.pdf"],rtl:false}
+ {id:21,title:"ABC Exercises",sub:"Trace and learn with Zahra · Hend Mohamed",pages:53,files:["books/b21.pdf"],rtl:false},
+ {id:22,title:"كتاب تلوين الحروف",sub:"من الألف إلى الياء · هند محمد",pages:57,files:["books/b22.pdf"],rtl:true}
 ];
