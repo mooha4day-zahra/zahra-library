@@ -27,5 +27,7 @@ const BOOKS=[
  {id:24,title:"Zahra's Day",sub:"Learn with Zahra · Short stories to color · English",pages:21,files:["books/b24.pdf"],rtl:false},
  {id:25,title:"يوم زهرة",sub:"تعلم مع زهرة · قصص قصيرة للتلوين",pages:21,files:["books/b25.pdf"],rtl:true},
  {id:26,title:"Bino's Day",sub:"Learn with Zahra · Short stories to color · English",pages:21,files:["books/b26.pdf"],rtl:false},
- {id:27,title:"يوم بينو",sub:"تعلم مع زهرة · قصص قصيرة للتلوين",pages:21,files:["books/b27.pdf"],rtl:true}
+ {id:27,title:"يوم بينو",sub:"تعلم مع زهرة · قصص قصيرة للتلوين",pages:21,files:["books/b27.pdf"],rtl:true},
+ {id:28,title:"Animals with Zahra",sub:"Learn with Zahra · A 30-animal coloring book · Hend Mohamed",pages:31,files:["books/b28.pdf"],rtl:false},
+ {id:29,title:"الحيوانات مع زهرة",sub:"تعلم مع زهرة · كراسة تلوين ٣٠ حيوان",pages:31,files:["books/b29.pdf"],rtl:true}
 ];
