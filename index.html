@@ -17,7 +17,7 @@ const g=document.getElementById('grid');
 BOOKS.forEach(b=>{
   const a=document.createElement('a');
   a.className='card'; a.href='viewer.html?b='+b.id;
-  a.innerHTML='<img src="covers/c'+b.id+'.jpg" alt="" loading="lazy"><div class="t">'+b.title+'</div><div class="s">'+b.sub+'</div><div class="p">'+b.pages+' صفحة</div>';
+  a.innerHTML='<img src="covers/c'+b.id+'.jpg?v=13" alt="" loading="lazy"><div class="t">'+b.title+'</div><div class="s">'+b.sub+'</div><div class="p">'+b.pages+' صفحة</div>';
   g.appendChild(a);
 });
 </script>
