@@ -62,6 +62,10 @@ async function open(){
   msg.style.display='block';msg.innerHTML='<img src="covers/c'+book.id+'.jpg" style="width:min(60vw,320px);border-radius:12px;display:block;margin:0 auto 14px"><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
   const url=book.files[vol];
   document.getElementById('dl').href=url;
+  if(/^https?:\/\//i.test(url)){
+    window.location.replace(url);
+    return;
+  }
   document.getElementById('dl').download=url.split('/').pop();
   if(pdf){try{pdf.destroy()}catch(e){}}
   const task=pdfjsLib.getDocument({url,cMapUrl:'./lib/cmaps/',cMapPacked:true,rangeChunkSize:524288,disableAutoFetch:true});
