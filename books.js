@@ -34,4 +34,7 @@ const BOOKS=[
  {id:29,title:"الحيوانات مع زهرة",sub:"تعلم مع زهرة · كراسة تلوين ٣٠ حيوان",pages:31,files:["books/b29.pdf"],rtl:true},
  {id:30,title:"Animals with Zahra: Scenes",sub:"Learn with Zahra · 30 scenes to colour · Hend Mohamed",pages:60,files:["books/b30.pdf"],rtl:false},
  {id:31,title:"Zahra and Friends",sub:"Learn with Zahra · Christmas colouring · Hend Mohamed",pages:50,files:["books/b31.pdf"],rtl:false}
+,
+ {id:33,title:"Zahra, Princess of the World",sub:"Learn with Zahra · 17 princesses from around the world · Hend Mohamed",pages:35,files:["books/b33.pdf"],rtl:false,cover:"https://drive.google.com/thumbnail?id=1XVjoH8DVAGmxtfUFJHpm846Sx7Gbi1no&sz=w600"},
+ {id:34,title:"زهرة أميرة العالم",sub:"تعلم مع زهرة · ١٧ أميرة من كل بلد · هند محمد",pages:35,files:["books/b34.pdf"],rtl:true,cover:"https://drive.google.com/thumbnail?id=1FocEWPJxJc-pmQ21EjEBKZA7zakiET2p&sz=w600"}
 ];
