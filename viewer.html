@@ -59,7 +59,7 @@ async function render(i,el){
 }
 let gen_=0;
 async function open(){
-  msg.style.display='block';msg.innerHTML='<img src="covers/c'+book.id+'.jpg" style="width:min(60vw,320px);border-radius:12px;display:block;margin:0 auto 14px"><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
+  msg.style.display='block';msg.innerHTML='<img src="'+(book.cover||("covers/c"+book.id+".jpg"))+'" style="width:min(60vw,320px);border-radius:12px;display:block;margin:0 auto 14px"><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
   const url=book.files[vol];
   document.getElementById('dl').href=url;
   if(/^https?:\/\//i.test(url)){
