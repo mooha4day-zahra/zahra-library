@@ -6,6 +6,7 @@ const BOOKS=[
  {id:4,title:"كراسة الأرقام",sub:"أتعلم الأرقام من ١ إلى ٢٠",pages:116,files:["books/b4.pdf"],rtl:true},
  {id:5,title:"أرقامي مع زهرة",sub:"كراسة تدريب الأرقام",pages:108,files:["books/b5.pdf"],rtl:true},
  {id:6,title:"Numbers with Zahra",sub:"أرقامي بالإنجليزي مع زهرة",pages:45,files:["books/b6.pdf"],rtl:false},
+ {id:32,title:"كراسة الحروف العربية مع زهرة",sub:"النسخة المطورة · أنشطة إضافية لتعلّم الحروف",pages:144,files:["https://drive.google.com/file/d/19QM1XBTVQa3F-V2GJ-fSP4XicUrxbHCI/view?usp=drivesdk&authuser=mooha4day%40gmail.com"],rtl:true},
  {id:7,title:"تعلم مع زهرة",sub:"كتاب تمارين الرياضيات",pages:127,files:["books/b7.pdf"],rtl:true},
  {id:8,title:"Learn with Zahra",sub:"Math Practice Book",pages:127,files:["books/b8.pdf"],rtl:false},
  {id:9,title:"كتاب الحساب",sub:"تعلم مع زهرة · من ٤ إلى ٦ سنوات",pages:170,files:["books/b9.pdf"],rtl:true},
