@@ -63,7 +63,18 @@ async function open(){
   const url=book.files[vol];
   document.getElementById('dl').href=url;
   if(/^https?:\/\//i.test(url)){
-    window.location.replace(url);
+    const driveId = url.match(/\/file\/d\/([^/]+)/)?.[1] || url.match(/[?&]id=([^&]+)/)?.[1];
+    if (!driveId) throw new Error('رابط الكتاب الخارجي غير صالح');
+    const preview = document.createElement('iframe');
+    preview.src = 'https://drive.google.com/file/d/' + encodeURIComponent(driveId) + '/preview';
+    preview.title = book.title;
+    preview.allow = 'autoplay';
+    preview.style.cssText = 'display:block;width:min(100%,1100px);height:calc(100dvh - 115px);min-height:520px;border:0;background:#fff;margin:0 auto';
+    pagesEl.replaceChildren(preview);
+    document.getElementById('dl').href = 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(driveId);
+    document.getElementById('dl').removeAttribute('download');
+    msg.style.display='none';
+    info.textContent = book.pages + ' صفحة';
     return;
   }
   document.getElementById('dl').download=url.split('/').pop();
