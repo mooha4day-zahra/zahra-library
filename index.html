@@ -14,7 +14,7 @@
 <script src="books.js?v=18"></script>
 <script>
 const g=document.getElementById('grid');
-BOOKS.forEach(b=>{
+window.BOOKS.forEach(b=>{
   const a=document.createElement('a');
   a.className='card'; a.href='viewer.html?b='+b.id;
   const cover=b.cover || ("covers/c"+b.id+".jpg?v=13");
