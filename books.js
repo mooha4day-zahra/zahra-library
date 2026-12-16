@@ -36,5 +36,11 @@ const BOOKS=[
  {id:31,title:"Zahra and Friends",sub:"Learn with Zahra · Christmas colouring · Hend Mohamed",pages:50,files:["books/b31.pdf"],rtl:false}
 ,
  {id:33,title:"Zahra, Princess of the World",sub:"Learn with Zahra · 17 princesses from around the world · Hend Mohamed",pages:35,files:["books/b33.pdf"],rtl:false,cover:"https://drive.google.com/thumbnail?id=1XVjoH8DVAGmxtfUFJHpm846Sx7Gbi1no&sz=w600"},
- {id:34,title:"زهرة أميرة العالم",sub:"تعلم مع زهرة · ١٧ أميرة من كل بلد · هند محمد",pages:35,files:["books/b34.pdf"],rtl:true,cover:"https://drive.google.com/thumbnail?id=1FocEWPJxJc-pmQ21EjEBKZA7zakiET2p&sz=w600"}
+ {id:34,title:"زهرة أميرة العالم",sub:"تعلم مع زهرة · ١٧ أميرة من كل بلد · هند محمد",pages:35,files:["books/b34.pdf"],rtl:true,cover:"https://drive.google.com/thumbnail?id=1FocEWPJxJc-pmQ21EjEBKZA7zakiET2p&sz=w600"},
+ {id:35,title:"Bino the Clever Rascal",sub:"Learn with Zahra · A Coloring and Reading Book · 31 pages",pages:31,files:["books/b35.pdf"],rtl:false},
+ {id:36,title:"بينو الشقي الذكي",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · ٣١ صفحة",pages:31,files:["books/b36.pdf"],rtl:true},
+ {id:37,title:"Bino at School",sub:"Learn with Zahra · A Coloring and Reading Book · 31 pages",pages:31,files:["books/b37.pdf"],rtl:false},
+ {id:38,title:"بينو في المدرسة",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · ٣١ صفحة",pages:31,files:["books/b38.pdf"],rtl:true},
+ {id:39,title:"Mandala Coloring Book",sub:"Learn with Zahra · 30 Fun Designs for Kids",pages:31,files:["books/b39.pdf"],rtl:false},
+ {id:40,title:"ماندالا التلوين",sub:"تعلم مع زهرة · ٣٠ رسمة ممتعة للأطفال",pages:31,files:["books/b40.pdf"],rtl:true}
 ];
