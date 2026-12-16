@@ -1,0 +1,34 @@
+name: Educational book OCR audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'books/**'
+      - '.github/workflows/book-audit.yml'
+      - 'scripts/audit_books.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install OCR dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ara tesseract-ocr-eng
+          python -m pip install --upgrade pip
+          pip install pymupdf pillow pytesseract
+      - name: OCR every page in every local book
+        run: python scripts/audit_books.py
+      - name: Upload OCR audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: zahra-library-full-book-ocr-audit
+          path: audit-output/
+          retention-days: 14
