@@ -3,16 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#221d33">
 <title>مكتبة زهرة</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body class="view">
-<div class="bar">
-  <a href="index.html" class="alt" id="home">⌂ المكتبة</a>
-  <button id="zo" class="alt">−</button><button id="zi" class="alt">+</button><button id="fit" class="alt">⤢</button>
+<div class="bar" id="bar">
+  <a href="index.html" class="alt" id="home" aria-label="رجوع إلى المكتبة" title="المكتبة">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+  <button id="zo" class="alt zoom" aria-label="تصغير" title="تصغير"><span class="icon">−</span></button>
+  <button id="zi" class="alt zoom" aria-label="تكبير" title="تكبير"><span class="icon">+</span></button>
+  <button id="fit" class="alt zoom" aria-label="ملء العرض" title="ملء العرض">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5"/><path d="M20 15v5h-5"/><path d="M15 4h5v5"/><path d="M9 20H4v-5"/></svg>
+  </button>
   <span class="info" id="info" dir="ltr"></span>
-  <span class="ttl" id="ttl"></span>
-  <a id="dl" href="#" download>⬇ PDF</a>
+  <span class="ttl" id="ttl" dir="auto"></span>
+  <a id="dl" class="primary" href="#" download aria-label="تنزيل الملف">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+    <span class="dl-label">PDF</span>
+  </a>
 </div>
 <div class="vols" id="vols" style="display:none"></div>
 <div id="scroll"><div id="msg">جاري التحميل…</div><div id="pages"></div></div>
@@ -24,10 +34,11 @@ const q=new URLSearchParams(location.search);
 const book=window.BOOKS.find(b=>b.id==q.get('b'))||window.BOOKS[0];
 let vol=Math.max(0,Math.min(book.files.length-1,(+q.get('v')||1)-1));
 document.getElementById('ttl').textContent=book.title;
+document.title=book.title+' · مكتبة زهرة';
 const scroll=document.getElementById('scroll'),pagesEl=document.getElementById('pages'),msg=document.getElementById('msg'),info=document.getElementById('info');
 let pdf=null,zoom=1,base=0,pageSizes=[],io=null,rendering=new Map(),pageCount=0;
 const MAXPX=3400;
-function fitWidth(){return Math.min(scroll.clientWidth-16,900)}
+function fitWidth(){return Math.min(scroll.clientWidth-8,900)}
 function layout(){
   base=fitWidth();
   [...pagesEl.children].forEach((el,i)=>{
@@ -59,7 +70,7 @@ async function render(i,el){
 }
 let gen_=0;
 async function open(){
-  msg.style.display='block';msg.innerHTML='<img src="'+(book.cover||("covers/c"+book.id+".jpg"))+'" style="width:min(60vw,320px);border-radius:12px;display:block;margin:0 auto 14px"><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
+  msg.style.display='block';msg.innerHTML='<img src="'+(book.cover||("covers/c"+book.id+".jpg"))+'" alt=""><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
   const url=book.files[vol];
   document.getElementById('dl').href=url;
   if(/^https?:\/\//i.test(url)){
@@ -99,6 +110,22 @@ document.getElementById('zi').onclick=()=>{zoom=Math.min(4,zoom*1.25);layout()};
 document.getElementById('zo').onclick=()=>{zoom=Math.max(.5,zoom/1.25);layout()};
 document.getElementById('fit').onclick=()=>{zoom=1;layout()};
 window.addEventListener('resize',()=>{layout()});
+
+/* chrome gets out of the way: hide the bar while reading, bring it back on a tap */
+const bar=document.getElementById('bar');
+let lastY=scroll.scrollTop,barT=null;
+function showBar(){bar.classList.remove('hide');clearTimeout(barT);barT=setTimeout(()=>{if(scroll.scrollTop>80)bar.classList.add('hide')},2600)}
+function toggleBar(){bar.classList.contains('hide')?showBar():(bar.classList.remove('hide'),clearTimeout(barT))}
+scroll.addEventListener('scroll',()=>{
+  const y=scroll.scrollTop;
+  if(y>120&&y>lastY+8){bar.classList.add('hide');clearTimeout(barT)}
+  else if(y<lastY-8){showBar()}
+  lastY=y;
+},{passive:true});
+scroll.addEventListener('click',e=>{if(e.target.closest('a,button'))return;toggleBar()});
+bar.addEventListener('pointerenter',()=>{clearTimeout(barT)});
+showBar();
+
 // pinch zoom
 let pd=0,pz=1;
 scroll.addEventListener('touchstart',e=>{if(e.touches.length==2){pd=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);pz=zoom}},{passive:true});

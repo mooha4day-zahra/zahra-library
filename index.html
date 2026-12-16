@@ -3,13 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fdf7ec">
 <title>مكتبة زهرة</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body class="lib">
-<header class="top"><h1>🌈 مكتبة زهرة</h1><p>كتب تمهيدي بجودة الطباعة · تأليف مس هند محمد</p></header>
-<main id="grid" class="grid"></main>
-<div class="app"><a href="https://github.com/mooha4day-zahra/zahra-library/releases/download/v18.0/zahra-library.apk">📱 تحميل تطبيق أندرويد (يشتغل بدون إنترنت)</a></div>
+<header class="top">
+  <svg class="mark" viewBox="0 0 44 28" aria-hidden="true" focusable="false">
+    <g fill="none" stroke-width="3.4" stroke-linecap="round">
+      <path d="M4 25a18 18 0 0 1 36 0" stroke="#d8357f"/>
+      <path d="M10 25a12 12 0 0 1 24 0" stroke="#f2a93b"/>
+      <path d="M16 25a6 6 0 0 1 12 0" stroke="#157f74"/>
+    </g>
+  </svg>
+  <h1>مكتبة زهرة</h1>
+  <p>كتب تمهيدي بجودة الطباعة · تأليف مس هند محمد</p>
+</header>
+<main id="grid" class="grid" aria-label="الكتب"></main>
+<div class="app">
+  <a href="https://github.com/mooha4day-zahra/zahra-library/releases/download/v18.0/zahra-library.apk">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/>
+    </svg>
+    <span>تحميل تطبيق أندرويد (يشتغل بدون إنترنت)</span>
+  </a>
+</div>
 <footer class="foot">الكتب بملفات PDF الأصلية بجودة الطباعة A4 بدون أي ضغط للجودة</footer>
 <script src="books.js?v=20"></script>
 <script>
@@ -18,8 +36,20 @@ window.BOOKS.forEach(b=>{
   const a=document.createElement('a');
   a.className='card'; a.href='viewer.html?b='+b.id;
   const cover=b.cover || ("covers/c"+b.id+".jpg?v=13");
-  a.innerHTML='<img src="'+cover+'" alt="" loading="lazy"><div class="t">'+b.title+'</div><div class="s">'+b.sub+'</div><div class="p">'+b.pages+' صفحة</div>';
-  g.appendChild(a);
+  const el=document.createElement('img');
+  el.src=cover; el.alt=b.title; el.loading='lazy'; el.decoding='async';
+  const body=document.createElement('div'); body.className='body';
+  const t=document.createElement('div'); t.className='t'; t.textContent=b.title;
+  /* every catalog subtitle ends with the author after a middot: show it on its own quiet line */
+  const cut=b.sub.lastIndexOf(' \u00b7 ');
+  const desc=cut>0?b.sub.slice(0,cut):b.sub;
+  const who=cut>0?b.sub.slice(cut+3):'';
+  const d=document.createElement('div'); d.className='s'; d.textContent=desc;
+  const meta=document.createElement('div'); meta.className='meta';
+  const au=document.createElement('div'); au.className='a'; au.textContent=who;
+  const p=document.createElement('div'); p.className='p'; p.textContent=b.pages+' \u0635\u0641\u062d\u0629';
+  meta.append(au,p);
+  body.append(t,d,meta); a.append(el,body); g.appendChild(a);
 });
 </script>
 </body>
