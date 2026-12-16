@@ -1,4 +1,4 @@
-const BOOKS=[
+window.BOOKS=[
 
  {id:1,title:"هيا نتعلم مع زهرة",sub:"الحروف والحركات والقراءة",pages:216,files:["books/b1-1.pdf","books/b1-2.pdf","books/b1-3.pdf","books/b1-4.pdf"],rtl:true},
  {id:2,title:"كراسة الحروف العربية",sub:"حروفي العربية مع زهرة",pages:144,files:["books/b2.pdf"],rtl:true},

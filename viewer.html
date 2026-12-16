@@ -21,7 +21,7 @@
 import * as pdfjsLib from './lib/pdf.min.mjs';
 pdfjsLib.GlobalWorkerOptions.workerSrc='./lib/pdf.worker.min.mjs';
 const q=new URLSearchParams(location.search);
-const book=BOOKS.find(b=>b.id==q.get('b'))||BOOKS[0];
+const book=window.BOOKS.find(b=>b.id==q.get('b'))||window.BOOKS[0];
 let vol=Math.max(0,Math.min(book.files.length-1,(+q.get('v')||1)-1));
 document.getElementById('ttl').textContent=book.title;
 const scroll=document.getElementById('scroll'),pagesEl=document.getElementById('pages'),msg=document.getElementById('msg'),info=document.getElementById('info');
