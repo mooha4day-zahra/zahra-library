@@ -43,6 +43,6 @@ window.BOOKS=[
  {id:38,title:"بينو في المدرسة",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · هند محمد",pages:31,files:["books/b38.pdf"],rtl:true},
  {id:39,title:"Mandala Coloring Book",sub:"Learn with Zahra · 30 Fun Designs for Kids · Hend Mohamed",pages:31,files:["books/b39.pdf"],rtl:false},
  {id:40,title:"ماندالا التلوين",sub:"تعلم مع زهرة · ٣٠ رسمة ممتعة للأطفال · هند محمد",pages:31,files:["books/b40.pdf"],rtl:true},
- {id:41,title:"Bino and the Dragon",sub:"A Story and Coloring Book · Learn with Bino · Hend Mohamed",pages:30,files:["books/b41.pdf"],rtl:false},
+ {id:41,title:"Bino and the Dragon",sub:"A Story and Coloring Book · Learn with Bino · Hind Mohamed",pages:30,files:["books/b41.pdf"],rtl:false},
  {id:42,title:"بينو والتنين",sub:"كتاب حكاية وتلوين · تعلم مع بينو · هند محمد",pages:30,files:["books/b42.pdf"],rtl:true}
 ];
