@@ -29,7 +29,7 @@ window.BOOKS=[
  {id:24,title:"Zahra's Day",sub:"Learn with Zahra · Short stories to color · English · Hind Mohamed",pages:24,files:["books/b24.pdf"],rtl:false},
  {id:25,title:"يوم زهرة",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:24,files:["books/b25.pdf"],rtl:true},
  {id:26,title:"Bino's Day",sub:"Learn with Zahra · Short stories to color · English · Hind Mohamed",pages:24,files:["books/b26.pdf"],rtl:false},
- {id:27,title:"يوم بينو",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:21,files:["books/b27.pdf"],rtl:true},
+ {id:27,title:"يوم بينو",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:24,files:["books/b27.pdf"],rtl:true},
  {id:28,title:"Animals with Zahra",sub:"Learn with Zahra · A 30-animal coloring book · Hind Mohamed",pages:31,files:["books/b28.pdf"],rtl:false},
  {id:29,title:"الحيوانات مع زهرة",sub:"تعلم مع زهرة · كراسة تلوين ٣٠ حيوان · هند محمد",pages:31,files:["books/b29.pdf"],rtl:true},
  {id:30,title:"Animals with Zahra: Scenes",sub:"Learn with Zahra · 30 scenes to colour · Hind Mohamed",pages:60,files:["books/b30.pdf"],rtl:false},
