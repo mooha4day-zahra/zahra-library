@@ -27,7 +27,7 @@ window.BOOKS=[
  {id:22,title:"كتاب تلوين الحروف",sub:"من الألف إلى الياء · هند محمد",pages:57,files:["books/b22.pdf"],rtl:true},
  {id:23,title:"Arabic Letters Workbook",sub:"My Arabic Letters with Zahra · English instructions · Pre-K, ages 3-5 · Hind Mohamed",pages:144,files:["books/b23.pdf"],rtl:true},
  {id:24,title:"Zahra's Day",sub:"Learn with Zahra · Short stories to color · English · Hind Mohamed",pages:24,files:["books/b24.pdf"],cover:"covers/c24.jpg?v=15",rtl:false},
- {id:25,title:"يوم زهرة",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:24,files:["books/b25.pdf"],rtl:true},
+ {id:25,title:"يوم زهرة",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:24,files:["books/b25.pdf"],cover:"covers/c25.jpg?v=15",rtl:true},
  {id:26,title:"Bino's Day",sub:"Learn with Zahra · Short stories to color · English · Hind Mohamed",pages:24,files:["books/b26.pdf"],rtl:false},
  {id:27,title:"يوم بينو",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:24,files:["books/b27.pdf"],rtl:true},
  {id:28,title:"Animals with Zahra",sub:"Learn with Zahra · A 30-animal coloring book · Hind Mohamed",pages:31,files:["books/b28.pdf"],rtl:false},
