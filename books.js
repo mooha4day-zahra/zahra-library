@@ -1,12 +1,10 @@
 window.BOOKS=[
 
  {id:1,title:"هيا نتعلم مع زهرة",sub:"الحروف والحركات والقراءة · هند محمد",pages:216,files:["books/b1-1.pdf","books/b1-2.pdf","books/b1-3.pdf","books/b1-4.pdf"],rtl:true},
- {id:2,title:"كراسة الحروف العربية",sub:"حروفي العربية مع زهرة · هند محمد",pages:144,files:["books/b2.pdf"],rtl:true},
  {id:3,title:"My ABC Workbook",sub:"كراسة الحروف الإنجليزية · هند محمد",pages:192,files:["books/b3.pdf"],rtl:false},
  {id:4,title:"كراسة الأرقام",sub:"أتعلم الأرقام من ١ إلى ٢٠ · هند محمد",pages:116,files:["books/b4.pdf"],rtl:true},
  {id:5,title:"أرقامي مع زهرة",sub:"كراسة تدريب الأرقام · هند محمد",pages:108,files:["books/b5.pdf"],rtl:true},
  {id:6,title:"Numbers with Zahra",sub:"أرقامي بالإنجليزي مع زهرة · هند محمد",pages:45,files:["books/b6.pdf"],rtl:false},
- {id:32,title:"كراسة الحروف العربية مع زهرة",sub:"النسخة المطورة · إرشادات عربي وإنجليزي مع نطق الحروف · صفحتان لكل حرف وألعاب مراجعة · هند محمد",pages:144,files:["books/b32.pdf"],rtl:true},
  {id:7,title:"تعلم مع زهرة",sub:"كتاب تمارين الرياضيات · هند محمد",pages:127,files:["books/b7.pdf"],rtl:true},
  {id:8,title:"Learn with Zahra",sub:"Math Practice Book · Hind Mohamed",pages:127,files:["books/b8.pdf"],rtl:false},
  {id:9,title:"كتاب الحساب",sub:"تعلم مع زهرة · من ٤ إلى ٦ سنوات · هند محمد",pages:170,files:["books/b9.pdf"],rtl:true},
@@ -25,7 +23,7 @@ window.BOOKS=[
  {id:20,title:"Counting Fun",sub:"Count and color with Zahra · Hind Mohamed",pages:41,files:["books/b20.pdf"],rtl:false},
  {id:21,title:"ABC Exercises",sub:"Trace and learn with Zahra · Hind Mohamed",pages:53,files:["books/b21.pdf"],rtl:false},
  {id:22,title:"كتاب تلوين الحروف",sub:"من الألف إلى الياء · هند محمد",pages:57,files:["books/b22.pdf"],rtl:true},
- {id:23,title:"Arabic Letters Workbook",sub:"My Arabic Letters with Zahra · English instructions · Pre-K, ages 3-5 · Hind Mohamed",pages:144,files:["books/b23.pdf"],rtl:true},
+ {id:23,title:"Arabic Letters Workbook",sub:"My Arabic Letters with Zahra · English instructions · Pre-K, ages 3-5 · Hind Mohamed",pages:144,files:["books/b23.pdf"],cover:"covers/c23.jpg?v=15",rtl:true},
  {id:24,title:"Zahra's Day",sub:"Learn with Zahra · Short stories to color · English · Hind Mohamed",pages:24,files:["books/b24.pdf"],cover:"covers/c24.jpg?v=15",rtl:false},
  {id:25,title:"يوم زهرة",sub:"تعلم مع زهرة · قصص قصيرة للتلوين · هند محمد",pages:24,files:["books/b25.pdf"],cover:"covers/c25.jpg?v=15",rtl:true},
  {id:26,title:"Bino's Day",sub:"Learn with Zahra · Short stories to color · English · Hind Mohamed",pages:24,files:["books/b26.pdf"],rtl:false},
