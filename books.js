@@ -45,4 +45,6 @@ window.BOOKS=[
  {id:42,title:"بينو والتنين",sub:"كتاب حكاية وتلوين · تعلم مع بينو · هند محمد",pages:30,files:["books/b42.pdf"],rtl:true},
  {id:43,title:"Bino and the Monster",sub:"A Coloring and Reading Book · Learn with Zahra · Hind Mohamed",pages:31,files:["books/b43.pdf"],rtl:false},
  {id:44,title:"بينو والوحش",sub:"كتاب تلوين وقراءة · تعلم مع زهرة · هند محمد",pages:31,files:["books/b44.pdf"],rtl:true}
+,
+ {id:45,title:"زهرة وبينو",sub:"كتاب تلوين وقراءة · هند محمد",pages:31,files:["books/b45.pdf"],rtl:true}
 ];
