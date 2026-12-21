@@ -73,7 +73,7 @@ async function open(){
   msg.style.display='block';msg.innerHTML='<img src="'+(book.cover||("covers/c"+book.id+".jpg"))+'" alt=""><div id="prog">جاري التحميل…</div>';pagesEl.innerHTML='';
   const url=book.files[vol];
   document.getElementById('dl').href=url;
-  if(/^https?:\/\//i.test(url)){
+  if(/^https?:\/\/(?:drive|docs)\.google\.com\//i.test(url)){
     const driveId = url.match(/\/file\/d\/([^/]+)/)?.[1] || url.match(/[?&]id=([^&]+)/)?.[1];
     if (!driveId) throw new Error('رابط الكتاب الخارجي غير صالح');
     const preview = document.createElement('iframe');
