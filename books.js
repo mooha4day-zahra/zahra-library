@@ -1,6 +1,8 @@
+// Large books live in zahra-library-media (served via raw.githubusercontent.com).
+// When building the APK, rewrite these URLs back to "books/<name>.pdf".
 window.BOOKS=[
 
- {id:1,title:"هيا نتعلم مع زهرة",sub:"الحروف والحركات والقراءة · هند محمد",pages:216,files:["books/b1-1.pdf","books/b1-2.pdf","books/b1-3.pdf","books/b1-4.pdf"],rtl:true},
+ {id:1,title:"هيا نتعلم مع زهرة",sub:"الحروف والحركات والقراءة · هند محمد",pages:216,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b1-1.pdf","https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b1-2.pdf","https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b1-3.pdf","https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b1-4.pdf"],rtl:true},
  {id:3,title:"My ABC Workbook",sub:"كراسة الحروف الإنجليزية · هند محمد",pages:192,files:["books/b3.pdf"],rtl:false},
  {id:4,title:"كراسة الأرقام",sub:"أتعلم الأرقام من ١ إلى ٢٠ · هند محمد",pages:116,files:["books/b4.pdf"],rtl:true},
  {id:5,title:"أرقامي مع زهرة",sub:"كراسة تدريب الأرقام · هند محمد",pages:108,files:["books/b5.pdf"],rtl:true},
@@ -33,13 +35,13 @@ window.BOOKS=[
  {id:30,title:"Animals with Zahra: Scenes",sub:"Learn with Zahra · 30 scenes to colour · Hind Mohamed",pages:60,files:["books/b30.pdf"],rtl:false},
  {id:31,title:"Zahra and Friends",sub:"Learn with Zahra · Christmas colouring · Hind Mohamed",pages:50,files:["books/b31.pdf"],rtl:false}
 ,
- {id:33,title:"Zahra, Princess of the World",sub:"Learn with Zahra · 17 princesses from around the world · Hind Mohamed",pages:35,files:["books/b33.pdf"],rtl:false},
- {id:34,title:"زهرة أميرة العالم",sub:"تعلم مع زهرة · ١٧ أميرة من كل بلد · هند محمد",pages:35,files:["books/b34.pdf"],rtl:true},
- {id:35,title:"Bino the Clever Rascal",sub:"Learn with Zahra · A Coloring and Reading Book · Hind Mohamed",pages:31,files:["books/b35.pdf"],rtl:false},
- {id:36,title:"بينو الشقي الذكي",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · هند محمد",pages:31,files:["books/b36.pdf"],rtl:true},
- {id:37,title:"Bino at School",sub:"Learn with Zahra · A Coloring and Reading Book · Hind Mohamed",pages:31,files:["books/b37.pdf"],rtl:false},
- {id:38,title:"بينو في المدرسة",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · هند محمد",pages:31,files:["books/b38.pdf"],rtl:true},
- {id:39,title:"Mandala Coloring Book",sub:"Learn with Zahra · 30 Fun Designs for Kids · Hind Mohamed",pages:31,files:["books/b39.pdf"],rtl:false},
+ {id:33,title:"Zahra, Princess of the World",sub:"Learn with Zahra · 17 princesses from around the world · Hind Mohamed",pages:35,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b33.pdf"],rtl:false},
+ {id:34,title:"زهرة أميرة العالم",sub:"تعلم مع زهرة · ١٧ أميرة من كل بلد · هند محمد",pages:35,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b34.pdf"],rtl:true},
+ {id:35,title:"Bino the Clever Rascal",sub:"Learn with Zahra · A Coloring and Reading Book · Hind Mohamed",pages:31,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b35.pdf"],rtl:false},
+ {id:36,title:"بينو الشقي الذكي",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · هند محمد",pages:31,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b36.pdf"],rtl:true},
+ {id:37,title:"Bino at School",sub:"Learn with Zahra · A Coloring and Reading Book · Hind Mohamed",pages:31,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b37.pdf"],rtl:false},
+ {id:38,title:"بينو في المدرسة",sub:"تعلم مع زهرة · كتاب تلوين وقراءة · هند محمد",pages:31,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b38.pdf"],rtl:true},
+ {id:39,title:"Mandala Coloring Book",sub:"Learn with Zahra · 30 Fun Designs for Kids · Hind Mohamed",pages:31,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b39.pdf"],rtl:false},
  {id:40,title:"ماندالا التلوين",sub:"تعلم مع زهرة · ٣٠ رسمة ممتعة للأطفال · هند محمد",pages:31,files:["books/b40.pdf"],rtl:true},
  {id:41,title:"Bino and the Dragon",sub:"A Story and Coloring Book · Learn with Bino · Hind Mohamed",pages:30,files:["books/b41.pdf"],rtl:false},
  {id:42,title:"بينو والتنين",sub:"كتاب حكاية وتلوين · تعلم مع بينو · هند محمد",pages:30,files:["books/b42.pdf"],rtl:true},
