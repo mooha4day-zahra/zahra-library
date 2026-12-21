@@ -54,4 +54,5 @@ window.BOOKS=[
  {id:47,title:"الحيوانات البرّية",sub:"كتاب التلوين والمعلومات والمغامرات · هند محمد",pages:56,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b47.pdf"],rtl:true},
  {id:48,title:"الديناصورات",sub:"كتاب تلوين ومعلومات · هند محمد",pages:40,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b48.pdf"],rtl:true},
  {id:49,title:"Wild Animals",sub:"A Deluxe Coloring, Facts & Discovery Book · Ages 4–8 · Hind Mohamed",pages:40,files:["books/b49.pdf"],cover:"covers/c49.jpg?v=1",rtl:false},
+ {id:50,title:"Friendly Animals with Zahra",sub:"A Coloring and Fun Facts Book · Ages 3–7 · Hind Mohamed",pages:36,files:["books/b50.pdf"],cover:"covers/c50.jpg?v=1",rtl:false},
 ];
