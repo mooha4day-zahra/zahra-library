@@ -50,5 +50,7 @@ window.BOOKS=[
 ,
  {id:45,title:"زهرة وبينو",sub:"كتاب تلوين وقراءة · هند محمد",pages:31,files:["books/b45.pdf"],rtl:true}
 ,
- {id:46,title:"Zahra and Bino",sub:"A Coloring and Reading Book · Learn with Zahra · Hind Mohamed",pages:31,files:["books/b46-600.pdf"],rtl:false}
+ {id:46,title:"Zahra and Bino",sub:"A Coloring and Reading Book · Learn with Zahra · Hind Mohamed",pages:31,files:["books/b46-600.pdf"],rtl:false},
+ {id:47,title:"الحيوانات البرّية",sub:"كتاب التلوين والمعلومات والمغامرات · هند محمد",pages:56,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b47.pdf"],rtl:true},
+ {id:48,title:"الديناصورات",sub:"كتاب تلوين ومعلومات · هند محمد",pages:40,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b48.pdf"],rtl:true},
 ];
