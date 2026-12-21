@@ -50,5 +50,5 @@ window.BOOKS=[
 ,
  {id:45,title:"زهرة وبينو",sub:"كتاب تلوين وقراءة · هند محمد",pages:31,files:["books/b45.pdf"],rtl:true}
 ,
- {id:46,title:"Zahra and Bino",sub:"A Coloring and Reading Book · Learn with Zahra · Hind Mohamed",pages:31,files:["books/b46b.pdf"],rtl:false}
+ {id:46,title:"Zahra and Bino",sub:"A Coloring and Reading Book · Learn with Zahra · Hind Mohamed",pages:31,files:["books/b46-600.pdf"],rtl:false}
 ];
