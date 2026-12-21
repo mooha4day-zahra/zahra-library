@@ -53,4 +53,5 @@ window.BOOKS=[
  {id:46,title:"Zahra and Bino",sub:"A Coloring and Reading Book · Learn with Zahra · Hind Mohamed",pages:31,files:["books/b46-600.pdf"],rtl:false},
  {id:47,title:"الحيوانات البرّية",sub:"كتاب التلوين والمعلومات والمغامرات · هند محمد",pages:56,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b47.pdf"],rtl:true},
  {id:48,title:"الديناصورات",sub:"كتاب تلوين ومعلومات · هند محمد",pages:40,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b48.pdf"],rtl:true},
+ {id:49,title:"Wild Animals",sub:"A Deluxe Coloring, Facts & Discovery Book · Ages 4–8 · Hind Mohamed",pages:40,files:["books/b49.pdf"],cover:"covers/c49.jpg?v=1",rtl:false},
 ];
