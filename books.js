@@ -55,6 +55,6 @@ window.BOOKS=[
  {id:48,title:"الديناصورات",sub:"كتاب تلوين ومعلومات · هند محمد",pages:40,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b48.pdf"],rtl:true},
  {id:49,title:"Wild Animals",sub:"A Deluxe Coloring, Facts & Discovery Book · Ages 4–8 · Hind Mohamed",pages:40,files:["books/b49.pdf"],cover:"covers/c49.jpg?v=1",rtl:false},
  {id:51,title:"Friendly Animals with Zahra",sub:"A Coloring and Fun Facts Book · Ages 3–7 · Hind Mohamed",pages:36,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b51.pdf"],cover:"covers/c51.jpg?v=1",rtl:false},
- {id:52,title:"الحيوانات الأليفة مع زهرة",sub:"كتاب تلوين ومعلومات شيّقة للأطفال · هند محمد",pages:36,files:["books/b52.pdf"],cover:"covers/c52.jpg?v=1",rtl:true},
+ {id:52,title:"الحيوانات الأليفة مع زهرة",sub:"كتاب تلوين ومعلومات شيّقة للأطفال · هند محمد",pages:36,files:["books/b52.pdf?v=2"],cover:"covers/c52.jpg?v=1",rtl:true},
  {id:53,title:"Dinosaurs",sub:"A Coloring and Facts Book for Kids · Hind Mohamed",pages:31,files:["books/b53.pdf"],cover:"covers/c53.jpg?v=1",rtl:false},
 ];
