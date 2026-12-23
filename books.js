@@ -18,8 +18,8 @@ window.BOOKS=[
  {id:15,title:"كراسة تلوين الحيوانات والفواكه",sub:"تعلم مع زهرة · هند محمد",pages:11,files:["books/b15.pdf"],rtl:true},
  {id:16,title:"أصدقاء الألعاب",sub:"تعلم مع زهرة · هند محمد",pages:15,files:["books/b16.pdf"],rtl:true}
 ,
- {id:17,title:"Christmas Coloring Book 1",sub:"Learn with Zahra · Ages 4-5 · Hind Mohamed",pages:62,files:["books/b17.pdf"],rtl:false},
- {id:18,title:"Christmas Coloring Book 2",sub:"Learn with Zahra · Ages 6-8 · Hind Mohamed",pages:94,files:["books/b18.pdf"],rtl:false}
+ {id:17,title:"Christmas Coloring Book 1",sub:"Learn with Zahra · Ages 4-5 · Hind Mohamed",pages:62,files:["books/b17.pdf"],cover:"covers/c17.jpg?v=16",rtl:false},
+ {id:18,title:"Christmas Coloring Book 2",sub:"Learn with Zahra · Ages 6-8 · Hind Mohamed",pages:94,files:["books/b18.pdf"],cover:"covers/c18.jpg?v=16",rtl:false}
 ,
  {id:19,title:"تمارين العد",sub:"عد ولون مع زهرة · هند محمد",pages:41,files:["books/b19.pdf"],rtl:true},
  {id:20,title:"Counting Fun",sub:"Count and color with Zahra · Hind Mohamed",pages:41,files:["books/b20.pdf"],rtl:false},
