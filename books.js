@@ -57,4 +57,6 @@ window.BOOKS=[
  {id:51,title:"Friendly Animals with Zahra",sub:"A Coloring and Fun Facts Book · Ages 3–7 · Hind Mohamed",pages:36,files:["https://raw.githubusercontent.com/mooha4day-zahra/zahra-library-media/main/books/b51.pdf"],cover:"covers/c51.jpg?v=1",rtl:false},
  {id:52,title:"الحيوانات الأليفة مع زهرة",sub:"كتاب تلوين ومعلومات شيّقة للأطفال · هند محمد",pages:36,files:["books/b52.pdf?v=2"],cover:"covers/c52.jpg?v=1",rtl:true},
  {id:53,title:"Dinosaurs",sub:"A Coloring and Facts Book for Kids · Hind Mohamed",pages:31,files:["books/b53.pdf"],cover:"covers/c53.jpg?v=1",rtl:false},
+ {id:54,title:"Zahra and Bino in Ancient Egypt (English)",sub:"The Secret of the Pyramid and the Magic Symbols · Hind Mohamed",pages:24,files:["books/b54.pdf"],cover:"covers/c54.jpg?v=1",rtl:false},
+ {id:55,title:"زهرة وبينو في مصر القديمة (عربي)",sub:"سر الهرم والرموز السحرية · هند محمد",pages:24,files:["books/b55.pdf"],cover:"covers/c55.jpg?v=1",rtl:true}
 ];
